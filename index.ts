@@ -24,10 +24,10 @@ const handler = createToolHandler({
 export default defineTool({
   manifest: {
     pluginId: 'acedataWebExtrator',
-    version: '0.1.0',
+    version: '0.1.1',
     name: { en: 'Ace Data Cloud WebExtrator', 'zh-CN': 'Ace Data Cloud 网页提取' },
     description: { en: 'Extract Markdown and page metadata from one confirmed public webpage.', 'zh-CN': '确认后提取一个公开网页的 Markdown 与页面信息。' },
-    versionDescription: { en: 'Initial FastGPT release', 'zh-CN': '首个 FastGPT 版本' },
+    versionDescription: { en: 'Update bundled Zod to 4.6.6', 'zh-CN': '升级包内 Zod 至 4.6.6' },
     author: 'Ace Data Cloud',
     repoUrl: 'https://github.com/AceDataCloud/WebExtratorFastGPT',
     tutorialUrl: 'https://github.com/AceDataCloud/WebExtratorFastGPT#quick-start',
